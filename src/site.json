@@ -1,0 +1,292 @@
+{
+  "profile": {
+    "name": "Joshua Asoh",
+    "role": "Platform Engineer",
+    "company": "The Hartford",
+    "website": "https://juasoh.com",
+    "resume": "https://juasoh.com/Joshua_Asoh_Resume.pdf",
+    "linkedin": "https://www.linkedin.com/in/joshua-asoh",
+    "github": "https://github.com/ctmadejosh",
+    "email": "Joshua.asoh@my.ccsu.edu"
+  },
+  "projects": [
+    {
+      "title": "Social planner",
+      "context": "Personal, 2026",
+      "status": "Beta",
+      "description": "My own social media scheduler: write a post once and schedule it for Instagram, Threads, LinkedIn and TikTok, with stats and one inbox. Built with Claude around one rule: never post twice. Tested against simulated networks; real accounts are next.",
+      "links": [
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/social-planner.md"
+        },
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/social-planner"
+        }
+      ]
+    },
+    {
+      "title": "Josh's Edits",
+      "context": "Personal, 2026",
+      "status": "Live",
+      "description": "How my raw clips become finished vertical videos: Python and FFmpeg scripts, a design system for the look, Claude as the editor I direct, and a site to watch and save every version.",
+      "links": [
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/video-editing-workflow.md"
+        },
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/video-editing-workflow"
+        }
+      ]
+    },
+    {
+      "title": "Mụta Igbo",
+      "context": "Personal, 2026",
+      "status": "Live",
+      "description": "An app for English speakers learning Igbo. It offers phrases for the time of day, spells out how to say them, brings back the ones you forget, and translates short phrases with AI.",
+      "links": [
+        {
+          "label": "Open the app",
+          "url": "https://igbo.juasoh.com"
+        },
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/muta-igbo.md"
+        },
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/muta-igbo"
+        }
+      ]
+    },
+    {
+      "title": "VNS Caregivers website",
+      "context": "Family business, 2026",
+      "status": "Live",
+      "description": "A redesign of my parents' home care agency site, moved off Weebly to a static site on Cloudflare Workers. Built for readers over 60: large type, the phone number on every screen, mega menus, a caregiver portal, and a documented design system.",
+      "links": [
+        {
+          "label": "Visit the site",
+          "url": "https://vnscaregivers.com"
+        },
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/vns-caregivers-website.md"
+        },
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/vns-caregivers-website"
+        }
+      ]
+    },
+    {
+      "title": "Metro Testing Service website",
+      "context": "Family business, 2026",
+      "status": "Beta",
+      "description": "A redesign for my family's exam test center, made for nervous first-time visitors: real photos, one set of hours, a step-by-step test-day guide, and a button that puts the exam on your calendar. Launching on metrotestingct.com soon.",
+      "links": [
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/metro-testing-website.md"
+        },
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/metro-testing-website"
+        }
+      ]
+    },
+    {
+      "title": "AgentFlow",
+      "context": "Personal learning project, 2026",
+      "status": "Beta",
+      "description": "A multi-agent workflow platform I'm building to learn agent architecture. A policy router sends each request to the right agent, a DAG orchestrator runs multi-step workflows in parallel with timeouts and fallbacks, and every decision is traced. It calls three free public APIs and runs on a mock LLM by default, with Claude as an option.",
+      "links": [
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/agentflow.md"
+        }
+      ]
+    },
+    {
+      "title": "Rosewood Rounds",
+      "context": "Personal, 2026",
+      "status": "Live",
+      "description": "A cozy, original browser game for nursing students. You walk a small town as a doctor, visit patients, work out what's causing their symptoms, and give an SBAR handoff, with NCLEX-style questions along the way. Built phone-first; it can turn your own class notes (PDF or Word) into practice, all in the browser, with progress saved on the device.",
+      "links": [
+        {
+          "label": "Play it",
+          "url": "https://nursing.juasoh.com"
+        },
+        {
+          "label": "Read the documentation",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website/blob/main/docs/projects/rosewood-rounds.md"
+        }
+      ]
+    },
+    {
+      "title": "AI-Powered Lead Generation",
+      "context": "Personal",
+      "description": "Lead generation and outreach automation for a home care agency. It finds caregiving-related Reddit posts, scores them with AI, and logs leads and outreach in Airtable.",
+      "links": [
+        {
+          "label": "View the code on GitHub",
+          "url": "https://github.com/ctmadejosh/AI-Powered-Lead-Generation"
+        }
+      ]
+    },
+    {
+      "title": "Kate AI",
+      "context": "FactSet externship hackathon, 2024",
+      "description": "A Streamlit smart portfolio manager built for the hackathon that closed a two-week externship with 15 selected participants. It uses FactSet and news data to answer questions about stocks and portfolios.",
+      "links": [
+        {
+          "label": "View the code on GitHub",
+          "url": "https://github.com/ctmadejosh/MESH-Hackathon"
+        }
+      ]
+    },
+    {
+      "title": "AI Tools",
+      "context": "Personal",
+      "status": "Live",
+      "description": "A toolkit for AI-assisted development: reusable agent skills for repo scanning, shipping changes, docs, tests, and releases, plus instruction files that act as guardrails.",
+      "links": [
+        {
+          "label": "View the code on GitHub",
+          "url": "https://github.com/ctmadejosh/ai-tools"
+        }
+      ]
+    },
+    {
+      "title": "This website",
+      "context": "Personal, ongoing",
+      "status": "Live",
+      "description": "A pre-rendered React and TypeScript site on Cloudflare Workers, with a serverless AWS contact backend in Terraform (Lambda, API Gateway, DynamoDB, SES) and CI/CD in GitHub Actions.",
+      "links": [
+        {
+          "label": "View the code on GitHub",
+          "url": "https://github.com/ctmadejosh/joshua-asoh-portfolio-website"
+        },
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/this-website"
+        }
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "title": "Building ATLAS, the developer platform for 4,000+ engineers",
+      "context": "The Hartford · 2026",
+      "description": "ATLAS puts onboarding, builds, policy, telemetry, and AI tooling for The Hartford's engineers in one place: a CLI, a desktop agent, and IDE extensions. I build across all three, plus the telemetry behind them.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/atlas-developer-platform"
+        }
+      ]
+    },
+    {
+      "title": "The CEO-sponsored push to make onboarding self-service",
+      "context": "The Hartford · 2026",
+      "description": "A CEO-sponsored initiative to cut the time from an engineer's hire date to their first commit. I built parts of the day-one path, turned its guides into narrated videos, and onboarded people through it.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/self-service-onboarding"
+        }
+      ]
+    },
+    {
+      "title": "This website: built and run like a production service",
+      "context": "Personal project · 2026",
+      "description": "juasoh.com is a pre-rendered React site on Cloudflare, with a serverless contact backend on AWS defined in Terraform, CI/CD in GitHub Actions, and analytics that show where visitors come from.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/this-website"
+        }
+      ]
+    },
+    {
+      "title": "Josh's Edits: a video workflow where the edit is code",
+      "context": "Personal project · 2026",
+      "description": "I film parties, trips and my cat. This is how raw clips become finished vertical videos: scripts that cut them, a design system that keeps them consistent, Claude as the editor I direct, and a site that delivers them to a phone.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/video-editing-workflow"
+        }
+      ]
+    },
+    {
+      "title": "A social planner that never posts twice",
+      "context": "Personal project · 2026",
+      "description": "My own version of a social media scheduler: write a post once, schedule it for Instagram, Threads, LinkedIn and TikTok, and see stats, comments and messages in one place. The hard part is publishing safely when a network doesn't answer.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/social-planner"
+        }
+      ]
+    },
+    {
+      "title": "Mụta Igbo: learn the phrases you'd actually say today",
+      "context": "Personal project · 2026",
+      "description": "An app for English speakers learning Igbo, a language of southeastern Nigeria. It teaches phrases by the time of day, shows how to say them, and has a translator for anything it doesn't cover.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/muta-igbo"
+        }
+      ]
+    },
+    {
+      "title": "A home care website that also runs the office",
+      "context": "Family business · 2026",
+      "description": "My family's home care agency had 30 separate web pages and its staff paperwork scattered across them. The new site gives families clear answers, and gives the office one place to hire, onboard and get help.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/vns-caregivers-website"
+        }
+      ]
+    },
+    {
+      "title": "Calming test-day nerves with a better website",
+      "context": "Family business · 2026",
+      "description": "Metro Testing Service is an exam center my family runs. People visit its website the week of a big test, wanting to know where to go and what to bring. The redesign answers that first.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/metro-testing-website"
+        }
+      ]
+    },
+    {
+      "title": "A GenAI chatbot for internal documentation",
+      "context": "The Hartford · 2025 internship",
+      "description": "A retrieval-augmented chatbot on Claude 3.5 Sonnet and AWS Bedrock that answers engineers' questions from internal documentation.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/documentation-chatbot"
+        }
+      ]
+    },
+    {
+      "title": "Real-time inventory for a research lab",
+      "context": "Alexion-AstraZeneca · 2023",
+      "description": "A barcode-driven inventory system for biological samples and a BSL2 chemical inventory, built during a lab software internship.",
+      "links": [
+        {
+          "label": "Read the case study",
+          "url": "https://juasoh.com/work/lab-inventory-system"
+        }
+      ]
+    }
+  ]
+}

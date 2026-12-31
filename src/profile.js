@@ -1,12 +1,12 @@
+import { readFileSync } from "node:fs";
+
+// Made by `npm run sync` from the website's data. Don't edit site.json by hand.
+const site = JSON.parse(readFileSync(new URL("./site.json", import.meta.url), "utf8"));
+
+export const { projects, caseStudies } = site;
+
 export const profile = Object.freeze({
-  name: "Joshua Asoh",
-  role: "Platform Engineer",
-  company: "The Hartford",
-  website: "https://juasoh.com",
-  resume: "https://juasoh.com/Josh_Asoh_Resume_020926.pdf",
-  linkedin: "https://www.linkedin.com/in/joshua-asoh",
-  github: "https://github.com/ctmadejosh",
-  email: "Joshua.asoh@my.ccsu.edu",
+  ...site.profile,
   phone: "203-613-0475",
 });
 
