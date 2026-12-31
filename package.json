@@ -1,10 +1,10 @@
 {
   "name": "juasoh",
-  "version": "1.0.0",
-  "description": "Joshua Asoh's interactive terminal profile card",
+  "version": "1.1.0",
+  "description": "Joshua Asoh's interactive terminal profile card: projects, case studies and contact details",
   "type": "module",
   "bin": {
-    "juasoh": "./src/cli.js"
+    "juasoh": "./src/bin.js"
   },
   "files": [
     "src/",
@@ -16,7 +16,8 @@
   },
   "scripts": {
     "test": "node --test",
-    "start": "node src/cli.js"
+    "start": "node src/bin.js",
+    "sync": "node scripts/sync.mjs"
   },
   "dependencies": {
     "qrcode": "^1.5.4"
@@ -24,7 +25,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ctmadejosh/juasoh.git"
+    "url": "git+https://github.com/ctmadejosh/juasoh.git"
   },
   "homepage": "https://juasoh.com",
   "bugs": {
